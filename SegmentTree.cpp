@@ -7,6 +7,7 @@
 #define __WaffledCookies__ signed main
 using namespace std;
 
+// PROBLEM: RANGE UPDATE QUERIES - CSES
 const int N = 2e5 + 5, mod = 1e9 + 7, base = 167;
 int tc, n, q;
 ll a[N], t[4*N], lazy[4*N];
