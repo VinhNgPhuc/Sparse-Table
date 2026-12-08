@@ -7,6 +7,7 @@
 #define __WaffledCookies__ signed main
 using namespace std;
 
+//PROBLEM: RMQSQ - SPOJ 
 const int N = 1e5 + 5, mod = 1e9 + 7, base = 167;
 int tc, n, q;
 int a[N], t[N][21];
